@@ -33,4 +33,110 @@
     align-content:space-between;
   }
 }
-@media(max-width:900px){#about{grid-template-columns:1fr 1.4fr;gap:20px;padding:24px}#about .about-stack{grid-column:1/-1}}@media(max-width:600px){#about{grid-template-columns:1fr}#about .about-portrait{width:min(100%,340px);justify-self:center;aspect-ratio:501/778}}</style></head><body><header><a class="name" href="#home">KATHRYN SULLIVAN</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#perspective">Perspective</a><a href="#contact">Contact</a></nav></header><main><section class="hero" id="home"><img class="photo" src="skincare-tray.jpg" alt="Editorial silver tray with skincare, cherries and an empty martini glass"><div class="copy"><h1>BEAUTY,<br>BUSINESS &amp;<br>WELLNESS</h1><p class="eyebrow">Strategy / Product / Education / Experience</p><p class="tag">Where science, creativity, and consumer experience meet.</p><a class="button" href="#projects">Explore my work &nbsp; →</a></div></section><section class="detail" id="about"><div class="about-portrait"><img class="about-photo" src="about-flowers.jpg" alt="Red flowers, candle and stacked books"></div><div class="about-copy"><p class="eyebrow">About Me</p><h2>Bridging beauty, science, and consumer experience.</h2><p>My background sits at the intersection of business, science, creativity, and human experience.</p><p>With a degree in Interdisciplinary Studies and a foundation in business and science, I bring a multidisciplinary approach to understanding consumers, developing ideas, and solving problems.</p><p>My clinical dermatology experience has given me firsthand insight into consumer concerns, skincare education, product performance, and the importance of building trust. My background in marketing and corporate events has strengthened my interest in brand communication, creative strategy, and meaningful experiences.</p><p>As a certified Pilates instructor and aspiring entrepreneur, I continue to explore how innovation, education, and thoughtful design can transform the way people engage with brands, products, and services.</p><p>I am particularly drawn to opportunities that combine strategic thinking, creativity, and consumer insight to bring meaningful ideas to life.</p><div class="drivers"><p class="eyebrow">What drives me</p><div class="driver-grid"><div><svg viewBox="0 0 32 32"><path d="M12 3h8m-6 0v10L5 27q-1 2 2 2h18q3 0 2-2l-9-14V3M10 21h12"/></svg>Product innovation</div><div><svg viewBox="0 0 32 32"><path d="M4 29V18h5v11zM13 29V11h5v18zM22 29V4h5v25z"/></svg>Brand strategy</div><div><svg viewBox="0 0 32 32"><circle cx="16" cy="9" r="5"/><path d="M7 29v-5a9 9 0 0 1 18 0v5M4 17a5 5 0 0 0 0 10M28 17a5 5 0 0 1 0 10"/></svg>Consumer experience</div><div><svg viewBox="0 0 32 32"><path d="M16 28C4 24 2 15 3 9c7 1 11 6 13 19Zm0 0c12-4 14-13 13-19-7 1-11 6-13 19Zm0 0C8 18 10 9 16 3c6 6 8 15 0 25Z"/></svg>Wellness &amp; lifestyle</div></div></div></div><div class="about-stack"><div class="photo-frame"><img class="about-photo" src="about-beauty.jpg" alt="Burgundy makeup bag and cosmetics"></div><div class="photo-frame"><img class="about-photo" src="about-nyc.jpg" alt="New York skyline"></div><div class="photo-frame"><img class="about-photo" src="about-latte.jpg" alt="Iced latte with red straw and Cherry Mocha lip balm"></div></div></section><section class="detail" id="experience"><p class="eyebrow">Experience</p><h2>Experience &amp; Expertise</h2><p>Clinical dermatology, marketing internship experience, consumer education and certified Pilates instruction.</p></section><section class="detail" id="projects"><p class="eyebrow">Projects</p><h2>Selected Projects</h2><p>VIARA — independent digital styling project in development. FORMÉ — speculative skincare brand concept. The Movement Launch — speculative Pilates-inspired brand event concept.</p></section><section class="detail" id="perspective"><p class="eyebrow">Perspective</p><h2>Creative Perspective</h2><p>Exploring the intersection of beauty, wellness, innovation and consumer experience.</p></section><section class="contact" id="contact"><p class="eyebrow">Contact</p><h2>Let’s Connect</h2><a href="mailto:20katiesullivan@gmail.com">Email</a><a href="https://www.linkedin.com/in/kathryn-sullivan-23a50b207">LinkedIn</a></section></main></body></html>
+@media(max-width:900px){#about{grid-template-columns:1fr 1.4fr;gap:20px;padding:24px}#about .about-stack{grid-column:1/-1}}@media(max-width:600px){#about{grid-template-columns:1fr}#about .about-portrait{width:min(100%,340px);justify-self:center;aspect-ratio:501/778}}
+#experience {
+  padding:80px 6vw;
+  background:#f7efe3;
+}
+#experience .experience-intro {
+  margin:0 0 44px;
+  font-family:Georgia,serif;
+  font-size:19px;
+}
+#experience .experience-entry {
+  display:grid;
+  grid-template-columns:minmax(0,0.85fr) minmax(0,1.4fr);
+  gap:6vw;
+  padding:34px 0;
+  border-top:1px solid #85766a;
+}
+#experience .experience-entry:last-child {
+  border-bottom:1px solid #85766a;
+}
+#experience .experience-role .eyebrow {
+  margin:0 0 16px;
+}
+#experience h3 {
+  font:400 clamp(27px,2.8vw,40px)/1.15 'Bodoni Moda',Didot,Georgia,serif;
+  margin:0 0 18px;
+}
+#experience .experience-employer {
+  font-size:13px;
+  margin:0;
+}
+#experience .experience-description > p:first-child {
+  font:17px/1.65 Georgia,serif;
+  margin:0 0 16px;
+}
+#experience ul {
+  padding-left:18px;
+  margin:0 0 22px;
+  font-size:14px;
+  line-height:1.7;
+}
+#experience li + li {
+  margin-top:8px;
+}
+#experience .experience-focus {
+  font-size:12px;
+  line-height:1.7;
+  letter-spacing:0.03em;
+  margin:0;
+}
+@media(max-width:700px) {
+  #experience { padding:56px 24px; }
+  #experience .experience-entry { grid-template-columns:1fr; gap:24px; }
+  #experience .experience-intro { font-size:17px; margin-bottom:32px; }
+}
+</style></head><body><header><a class="name" href="#home">KATHRYN SULLIVAN</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#perspective">Perspective</a><a href="#contact">Contact</a></nav></header><main><section class="hero" id="home"><img class="photo" src="skincare-tray.jpg" alt="Editorial silver tray with skincare, cherries and an empty martini glass"><div class="copy"><h1>BEAUTY,<br>BUSINESS &amp;<br>WELLNESS</h1><p class="eyebrow">Strategy / Product / Education / Experience</p><p class="tag">Where science, creativity, and consumer experience meet.</p><a class="button" href="#projects">Explore my work &nbsp; →</a></div></section><section class="detail" id="about"><div class="about-portrait"><img class="about-photo" src="about-flowers.jpg" alt="Red flowers, candle and stacked books"></div><div class="about-copy"><p class="eyebrow">About Me</p><h2>Bridging beauty, science, and consumer experience.</h2><p>My background sits at the intersection of business, science, creativity, and human experience.</p><p>With a degree in Interdisciplinary Studies and a foundation in business and science, I bring a multidisciplinary approach to understanding consumers, developing ideas, and solving problems.</p><p>My clinical dermatology experience has given me firsthand insight into consumer concerns, skincare education, product performance, and the importance of building trust. My background in marketing and corporate events has strengthened my interest in brand communication, creative strategy, and meaningful experiences.</p><p>As a certified Pilates instructor and aspiring entrepreneur, I continue to explore how innovation, education, and thoughtful design can transform the way people engage with brands, products, and services.</p><p>I am particularly drawn to opportunities that combine strategic thinking, creativity, and consumer insight to bring meaningful ideas to life.</p><div class="drivers"><p class="eyebrow">What drives me</p><div class="driver-grid"><div><svg viewBox="0 0 32 32"><path d="M12 3h8m-6 0v10L5 27q-1 2 2 2h18q3 0 2-2l-9-14V3M10 21h12"/></svg>Product innovation</div><div><svg viewBox="0 0 32 32"><path d="M4 29V18h5v11zM13 29V11h5v18zM22 29V4h5v25z"/></svg>Brand strategy</div><div><svg viewBox="0 0 32 32"><circle cx="16" cy="9" r="5"/><path d="M7 29v-5a9 9 0 0 1 18 0v5M4 17a5 5 0 0 0 0 10M28 17a5 5 0 0 1 0 10"/></svg>Consumer experience</div><div><svg viewBox="0 0 32 32"><path d="M16 28C4 24 2 15 3 9c7 1 11 6 13 19Zm0 0c12-4 14-13 13-19-7 1-11 6-13 19Zm0 0C8 18 10 9 16 3c6 6 8 15 0 25Z"/></svg>Wellness &amp; lifestyle</div></div></div></div><div class="about-stack"><div class="photo-frame"><img class="about-photo" src="about-beauty.jpg" alt="Burgundy makeup bag and cosmetics"></div><div class="photo-frame"><img class="about-photo" src="about-nyc.jpg" alt="New York skyline"></div><div class="photo-frame"><img class="about-photo" src="about-latte.jpg" alt="Iced latte with red straw and Cherry Mocha lip balm"></div></div></section><section class="detail" id="experience" aria-labelledby="experience-title">
+  <p class="eyebrow">Experience</p>
+  <h2 id="experience-title">Experience &amp; Expertise</h2>
+  <p class="experience-intro">A foundation in business and science, shaped by hands-on work in dermatology, marketing, events, and wellness.</p>
+  <div class="experience-list">
+    <article class="experience-entry">
+      <div class="experience-role">
+        <p class="eyebrow">Beauty &amp; Science</p>
+        <h3>Clinical Dermatology</h3>
+        <p class="experience-employer">Buffalo Medical Group</p>
+      </div>
+      <div class="experience-description">
+        <p>Working directly with patients and physicians has deepened my understanding of skincare concerns, patient education, and the trust behind personal care decisions.</p>
+        <ul>
+          <li>Support medical and surgical procedures, clinical documentation, and appointment coordination.</li>
+          <li>Help train new medical assistants and scribes in clinical workflows.</li>
+        </ul>
+        <p class="experience-focus">Patient communication · Skincare education · Attention to detail</p>
+      </div>
+    </article>
+    <article class="experience-entry">
+      <div class="experience-role">
+        <p class="eyebrow">Business &amp; Brand Experience</p>
+        <h3>Marketing &amp; Corporate Events</h3>
+        <p class="experience-employer">Freed Maxick · Marketing Internship</p>
+      </div>
+      <div class="experience-description">
+        <p>My marketing internship introduced me to the planning and coordination behind corporate experiences, from networking events to conferences and company celebrations.</p>
+        <ul>
+          <li>Supported dinners, holiday parties, golf outings, and other corporate events.</li>
+          <li>Organized budget and receipt information and compared event costs to support planning.</li>
+        </ul>
+        <p class="experience-focus">Event coordination · Budget tracking · Organization</p>
+      </div>
+    </article>
+    <article class="experience-entry">
+      <div class="experience-role">
+        <p class="eyebrow">Wellness &amp; Education</p>
+        <h3>Pilates Instruction</h3>
+        <p class="experience-employer">Certified Comprehensive Pilates Instructor</p>
+      </div>
+      <div class="experience-description">
+        <p>Teaching group classes and private sessions has strengthened my ability to explain movement clearly, adapt my communication, and create a welcoming client experience.</p>
+        <ul>
+          <li>Plan and teach classes with thoughtful progressions and clear, approachable cues.</li>
+          <li>Organize wellness events and pop-ups that bring people together through movement.</li>
+        </ul>
+        <p class="experience-focus">Client education · Class programming · Community building</p>
+      </div>
+    </article>
+  </div>
+</section><section class="detail" id="projects"><p class="eyebrow">Projects</p><h2>Selected Projects</h2><p>VIARA — independent digital styling project in development. FORMÉ — speculative skincare brand concept. The Movement Launch — speculative Pilates-inspired brand event concept.</p></section><section class="detail" id="perspective"><p class="eyebrow">Perspective</p><h2>Creative Perspective</h2><p>Exploring the intersection of beauty, wellness, innovation and consumer experience.</p></section><section class="contact" id="contact"><p class="eyebrow">Contact</p><h2>Let’s Connect</h2><a href="mailto:20katiesullivan@gmail.com">Email</a><a href="https://www.linkedin.com/in/kathryn-sullivan-23a50b207">LinkedIn</a></section></main></body></html>
