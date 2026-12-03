@@ -1,264 +1,34 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kathryn Sullivan | Beauty, Business & Wellness</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=DM+Sans:wght@400;500&display=swap"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#100c09;color:#faf4ec;font-family:'DM Sans',Arial,sans-serif}header{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 4vw;flex-wrap:wrap}a{color:inherit;text-decoration:none}.name{font:400 24px 'Bodoni Moda',Didot,Georgia,serif;letter-spacing:.16em}nav{display:flex;gap:24px;flex-wrap:wrap}nav a,.eyebrow,.button{font-size:12px;letter-spacing:.14em;text-transform:uppercase}.hero{min-height:calc(100svh - 90px);display:grid;grid-template-columns:54% 46%;align-items:center}.photo{width:100%;display:block}.copy{padding:30px 5vw 50px 2vw}h1,h2{font:400 clamp(44px,5.5vw,90px)/1.02 'Bodoni Moda',Didot,Georgia,serif;font-style:normal;margin:0 0 24px}p{line-height:1.7}.tag{letter-spacing:.12em;text-transform:uppercase;margin:28px 0}.button{display:inline-block;border:1px solid currentColor;padding:16px 24px}a:hover{opacity:.75}section.detail{background:#f4ede5;color:#201812;padding:90px 10vw;min-height:55vh;border-bottom:1px solid #d8c9bc}section.detail h2{font-size:clamp(38px,5vw,64px)}section.detail p{max-width:700px}.contact{padding:80px 10vw}.contact a{display:inline-block;margin:12px 20px 12px 0;text-decoration:underline}@media(max-width:760px){header{padding:20px}nav{gap:14px}.hero{grid-template-columns:1fr;min-height:auto}.copy{padding:32px 24px 60px}.name{font-size:20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}#about{padding:32px 2.2vw;background:#f7efe3;display:grid;grid-template-columns:32% 36% 27%;gap:2.5%;align-items:stretch}#about .about-portrait{position:relative;min-width:0;overflow:hidden}
-#about .about-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-#about .about-stack{
-  display:grid;
-  grid-template-columns:minmax(0,1fr);
-  place-self:center;
-  width:min(100%,280px);
-  gap:12px;
-  padding:14px 14px 24px;
-  background:#080808;
-}
-#about .photo-frame{
-  aspect-ratio:1 / 1;
-  overflow:hidden;
-  border:2px solid #fff;
-  min-width:0;
-}
-#about .about-stack img{
-  display:block;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-#about .about-stack img[src="about-beauty.jpg"],
-#about .about-stack img[src="about-nyc.jpg"]{
-  transform:scale(1.1);
-}
-#about .about-copy{padding:12px 0}#about h2{font-size:clamp(32px,3.4vw,60px);line-height:1.08;text-transform:uppercase}#about .about-copy p:not(.eyebrow){font-family:Georgia,serif;font-size:clamp(15px,1.2vw,20px);line-height:1.55}#about .drivers{border-top:1px solid #85766a;border-bottom:1px solid #85766a;margin-top:24px;padding:18px 0 36px}#about .driver-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;font-size:10px;letter-spacing:.09em;text-transform:uppercase}#about .driver-grid svg{display:block;margin:0 auto 10px;width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.2}@media(min-width:901px){
-  #about .about-stack{
-    place-self:stretch;
-    width:auto;
-    margin:-32px -2.2vw -32px 0;
-    align-content:space-between;
-  }
-}
-@media(max-width:900px){#about{grid-template-columns:1fr 1.4fr;gap:20px;padding:24px}#about .about-stack{grid-column:1/-1}}@media(max-width:600px){#about{grid-template-columns:1fr}#about .about-portrait{width:min(100%,340px);justify-self:center;aspect-ratio:501/778}}
-#experience {
-  padding:80px 6vw;
-  background:#f7efe3;
-}
-#experience .experience-intro {
-  margin:0 0 44px;
-  font-family:Georgia,serif;
-  font-size:19px;
-}
-#experience .experience-entry {
-  display:grid;
-  grid-template-columns:minmax(0,0.85fr) minmax(0,1.4fr);
-  gap:6vw;
-  padding:34px 0;
-  border-top:1px solid #85766a;
-}
-#experience .experience-entry:last-child {
-  border-bottom:1px solid #85766a;
-}
-#experience .experience-role .eyebrow {
-  margin:0 0 16px;
-}
-#experience h3 {
-  font:400 clamp(27px,2.8vw,40px)/1.15 'Bodoni Moda',Didot,Georgia,serif;
-  margin:0 0 18px;
-}
-#experience .experience-employer {
-  font-size:13px;
-  margin:0;
-}
-#experience .experience-description > p:first-child {
-  font:17px/1.65 Georgia,serif;
-  margin:0 0 16px;
-}
-#experience ul {
-  padding-left:18px;
-  margin:0 0 22px;
-  font-size:14px;
-  line-height:1.7;
-}
-#experience li + li {
-  margin-top:8px;
-}
-#experience .experience-focus {
-  font-size:12px;
-  line-height:1.7;
-  letter-spacing:0.03em;
-  margin:0;
-}
-@media(max-width:700px) {
-  #experience { padding:56px 24px; }
-  #experience .experience-entry { grid-template-columns:1fr; gap:24px; }
-  #experience .experience-intro { font-size:17px; margin-bottom:32px; }
-}
-
-#experience .experience-entry {
-  grid-template-columns:minmax(0,1fr) minmax(220px,30%);
-  align-items:center;
-  gap:5vw;
-}
-#experience .experience-role { margin-bottom:22px; }
-#experience .experience-visual {
-  width:100%;
-  aspect-ratio:1;
-  background-image:url('experience-photos.jpg');
-  background-size:100% 300%;
-  background-repeat:no-repeat;
-}
-#experience .experience-visual-1 { background-position:center top; }
-#experience .experience-visual-2 { background-position:center center; }
-#experience .experience-visual-3 { background-position:center bottom; }
-@media(max-width:700px) {
-  #experience .experience-entry { grid-template-columns:1fr; gap:24px; }
-  #experience .experience-visual { max-width:400px; justify-self:center; }
-}
-
-#perspective {
-  padding:72px 6vw 64px;
-  background:#37171e;
-  color:#f7efe3;
-}
-#perspective .perspective-heading { margin-bottom:38px; }
-#perspective .perspective-heading .eyebrow { margin:0 0 22px; color:#d8bcae; }
-#perspective h2 {
-  font-size:clamp(52px,7.8vw,112px);
-  line-height:0.98;
-  letter-spacing:-0.035em;
-  margin:0;
-}
-#perspective .perspective-feature {
-  display:grid;
-  grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);
-  align-items:center;
-  gap:0;
-}
-#perspective .perspective-image { margin:0; min-width:0; }
-#perspective .perspective-image img {
-  display:block; width:100%; height:auto;
-  aspect-ratio:1.25; object-fit:cover;
-}
-#perspective .perspective-note {
-  position:relative;
-  margin-left:-42px;
-  padding:44px;
-  background:#f2e6d5;
-  color:#37171e;
-}
-#perspective .perspective-note .eyebrow { margin:0 0 26px; font-size:10px; }
-#perspective .perspective-statement {
-  font:400 clamp(32px,3.4vw,48px)/1.14 'Bodoni Moda',Didot,Georgia,serif;
-  margin:0 0 24px;
-  color:#37171e;
-}
-#perspective .perspective-intro { font:16px/1.75 Georgia,serif; margin:0; }
-#perspective .perspective-grid {
-  margin-top:48px;
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:4vw;
-  border-top:1px solid #9c7775;
-  border-bottom:1px solid #9c7775;
-  padding:32px 0;
-}
-#perspective h3 { font:400 27px/1.25 'Bodoni Moda',Didot,Georgia,serif; margin:0 0 16px; }
-#perspective .perspective-grid p { color:#e2cec2; font-size:14px; line-height:1.8; margin:0; }
-@media(max-width:760px) {
-  #perspective { padding:48px 24px; }
-  #perspective .perspective-feature { grid-template-columns:1fr; }
-  #perspective .perspective-note { margin:-24px 14px 0; padding:28px; }
-  #perspective .perspective-grid { grid-template-columns:1fr; gap:28px; margin-top:36px; }
-  #perspective .perspective-heading { margin-bottom:30px; }
-}
-
-#experience h3 { color:#602a32; }
-#experience .experience-visual {
-  outline:1px solid #9c7775;
-  outline-offset:6px;
-}
-
-#experience .experience-banner {
-  margin:-80px -6vw 0;
-  padding:64px 6vw 52px;
-  background:#37171e;
-  color:#f7efe3;
-}
-#experience .experience-banner .eyebrow { margin:0 0 18px; color:#d8bcae; }
-#experience .experience-banner .experience-intro { margin:0; }
-#experience .experience-entry:first-child { border-top:0; }
-@media(max-width:700px) {
-  #experience .experience-banner {
-    margin:-56px -24px 0;
-    padding:44px 24px 36px;
-  }
-}
-</style></head><body><header><a class="name" href="#home">KATHRYN SULLIVAN</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#perspective">Perspective</a><a href="#contact">Contact</a></nav></header><main><section class="hero" id="home"><img class="photo" src="skincare-tray.jpg" alt="Editorial silver tray with skincare, cherries and an empty martini glass"><div class="copy"><h1>BEAUTY,<br>BUSINESS &amp;<br>WELLNESS</h1><p class="eyebrow">Strategy / Product / Education / Experience</p><p class="tag">Where science, creativity, and consumer experience meet.</p><a class="button" href="#projects">Explore my work &nbsp; →</a></div></section><section class="detail" id="about"><div class="about-portrait"><img class="about-photo" src="about-flowers.jpg" alt="Red flowers, candle and stacked books"></div><div class="about-copy"><p class="eyebrow">About Me</p><h2>Bridging beauty, science, and consumer experience.</h2><p>My background sits at the intersection of business, science, creativity, and human experience.</p><p>With a degree in Interdisciplinary Studies and a foundation in business and science, I bring a multidisciplinary approach to understanding consumers, developing ideas, and solving problems.</p><p>My clinical dermatology experience has given me firsthand insight into consumer concerns, skincare education, product performance, and the importance of building trust. My background in marketing and corporate events has strengthened my interest in brand communication, creative strategy, and meaningful experiences.</p><p>As a certified Pilates instructor and aspiring entrepreneur, I continue to explore how innovation, education, and thoughtful design can transform the way people engage with brands, products, and services.</p><p>I am particularly drawn to opportunities that combine strategic thinking, creativity, and consumer insight to bring meaningful ideas to life.</p><div class="drivers"><p class="eyebrow">What drives me</p><div class="driver-grid"><div><svg viewBox="0 0 32 32"><path d="M12 3h8m-6 0v10L5 27q-1 2 2 2h18q3 0 2-2l-9-14V3M10 21h12"/></svg>Product innovation</div><div><svg viewBox="0 0 32 32"><path d="M4 29V18h5v11zM13 29V11h5v18zM22 29V4h5v25z"/></svg>Brand strategy</div><div><svg viewBox="0 0 32 32"><circle cx="16" cy="9" r="5"/><path d="M7 29v-5a9 9 0 0 1 18 0v5M4 17a5 5 0 0 0 0 10M28 17a5 5 0 0 1 0 10"/></svg>Consumer experience</div><div><svg viewBox="0 0 32 32"><path d="M16 28C4 24 2 15 3 9c7 1 11 6 13 19Zm0 0c12-4 14-13 13-19-7 1-11 6-13 19Zm0 0C8 18 10 9 16 3c6 6 8 15 0 25Z"/></svg>Wellness &amp; lifestyle</div></div></div></div><div class="about-stack"><div class="photo-frame"><img class="about-photo" src="about-beauty.jpg" alt="Burgundy makeup bag and cosmetics"></div><div class="photo-frame"><img class="about-photo" src="about-nyc.jpg" alt="New York skyline"></div><div class="photo-frame"><img class="about-photo" src="about-latte.jpg" alt="Iced latte with red straw and Cherry Mocha lip balm"></div></div></section><section class="detail" id="experience" aria-labelledby="experience-title">
-<div class="experience-banner">
-  <p class="eyebrow">Experience</p>
-  <h2 id="experience-title">Experience &amp; Expertise</h2>
-  <p class="experience-intro">A foundation in business and science, shaped by hands-on work in dermatology, marketing, events, and wellness.</p>
-</div>
-  <div class="experience-list">
-    <article class="experience-entry"><div class="experience-text">
-      <div class="experience-role">
-        <p class="eyebrow">Beauty &amp; Science</p>
-        <h3>Clinical Dermatology</h3>
-        <p class="experience-employer">Buffalo Medical Group</p>
-      </div>
-      <div class="experience-description">
-        <p>Working directly with patients and physicians has deepened my understanding of skincare concerns, patient education, and the trust behind personal care decisions.</p>
-        <ul>
-          <li>Support medical and surgical procedures, clinical documentation, and appointment coordination.</li>
-          <li>Help train new medical assistants and scribes in clinical workflows.</li>
-        </ul>
-        <p class="experience-focus">Patient communication · Skincare education · Attention to detail</p>
-      </div>
-    </div><div class="experience-visual experience-visual-1" aria-hidden="true"></div></article>
-    <article class="experience-entry"><div class="experience-text">
-      <div class="experience-role">
-        <p class="eyebrow">Business &amp; Brand Experience</p>
-        <h3>Marketing &amp; Corporate Events</h3>
-        <p class="experience-employer">Freed Maxick · Marketing Internship</p>
-      </div>
-      <div class="experience-description">
-        <p>My marketing internship introduced me to the planning and coordination behind corporate experiences, from networking events to conferences and company celebrations.</p>
-        <ul>
-          <li>Supported dinners, holiday parties, golf outings, and other corporate events.</li>
-          <li>Organized budget and receipt information and compared event costs to support planning.</li>
-        </ul>
-        <p class="experience-focus">Event coordination · Budget tracking · Organization</p>
-      </div>
-    </div><div class="experience-visual experience-visual-2" aria-hidden="true"></div></article>
-    <article class="experience-entry"><div class="experience-text">
-      <div class="experience-role">
-        <p class="eyebrow">Wellness &amp; Education</p>
-        <h3>Pilates Instruction</h3>
-        <p class="experience-employer">Certified Comprehensive Pilates Instructor</p>
-      </div>
-      <div class="experience-description">
-        <p>Teaching group classes and private sessions has strengthened my ability to explain movement clearly, adapt my communication, and create a welcoming client experience.</p>
-        <ul>
-          <li>Plan and teach classes with thoughtful progressions and clear, approachable cues.</li>
-          <li>Organize wellness events and pop-ups that bring people together through movement.</li>
-        </ul>
-        <p class="experience-focus">Client education · Class programming · Community building</p>
-      </div>
-    </div><div class="experience-visual experience-visual-3" aria-hidden="true"></div></article>
-  </div>
-</section><section class="detail" id="projects"><p class="eyebrow">Projects</p><h2>Selected Projects</h2><p>VIARA — independent digital styling project in development. FORMÉ — speculative skincare brand concept. The Movement Launch — speculative Pilates-inspired brand event concept.</p></section><section class="detail" id="perspective" aria-labelledby="perspective-title">
-  <div class="perspective-heading">
-    <p class="eyebrow">The way I see it</p>
-    <h2 id="perspective-title">Creative Perspective</h2>
-  </div>
-  <div class="perspective-feature">
-    <figure class="perspective-image">
-      <img src="perspective-editorial.jpg" alt="Editorial still life of cream sketches, burgundy fabric, a calla lily, and golden serum" loading="lazy" width="1536" height="1024">
-    </figure>
-    <div class="perspective-note">
-      <p class="eyebrow">Beauty. Feeling. Connection.</p>
-      <p class="perspective-statement">Thoughtful details shape how people feel.</p>
-      <p class="perspective-intro">I’m drawn to the small things that make an experience personal. A thoughtful explanation, an inviting setting, a ritual worth returning to.</p>
-    </div>
-  </div>
-  <div class="perspective-grid">
-    <article><h3>Beauty with understanding.</h3><p>My experience in dermatology shapes my interest in beauty that pairs thoughtful products with clear, approachable education.</p></article>
-    <article><h3>Experiences with intention.</h3><p>From the atmosphere to the way someone is welcomed, I notice how individual details come together to make an experience feel considered.</p></article>
-    <article><h3>Wellness in everyday life.</h3><p>Teaching Pilates inspires me to explore experiences that make caring for ourselves feel inviting, personal, and easier to return to.</p></article>
-  </div>
-</section><section class="contact" id="contact"><p class="eyebrow">Contact</p><h2>Let’s Connect</h2><a href="mailto:20katiesullivan@gmail.com">Email</a><a href="https://www.linkedin.com/in/kathryn-sullivan-23a50b207">LinkedIn</a></section></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kathryn Sullivan | Beauty, Business &amp; Wellness</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&amp;family=DM+Sans:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>
+(function () {
+  const destinations = {
+    "#about": "about.html",
+    "#experience": "experience.html",
+    "#projects": "projects.html",
+    "#perspective": "about.html#perspective"
+  };
+  const destination = destinations[window.location.hash];
+  if (destination) window.location.replace(destination);
+})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+<a class="name" href="index.html">KATHRYN SULLIVAN</a>
+<nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a>
+<a href="about.html">About</a>
+<a href="experience.html">Experience</a>
+<a href="projects.html">Projects</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main"><section class="hero" id="home"><img class="photo" src="skincare-tray.jpg" alt="Editorial silver tray with skincare, cherries and an empty martini glass"><div class="copy"><h1>BEAUTY,<br>BUSINESS &amp;<br>WELLNESS</h1><p class="eyebrow">Strategy / Product / Education / Experience</p><p class="tag">Where science, creativity, and consumer experience meet.</p><a class="button" href="projects.html">Explore my work &nbsp; →</a></div></section></main>
+<footer class="contact" id="contact"><p class="eyebrow">Contact</p><h2>Let’s Connect</h2><a href="mailto:20katiesullivan@gmail.com">Email</a><a href="https://www.linkedin.com/in/kathryn-sullivan-23a50b207">LinkedIn</a></footer>
+</body>
+</html>
