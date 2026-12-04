@@ -196,11 +196,13 @@ a:focus-visible { outline:2px solid #b99b86; outline-offset:6px; }
 #experience-title { font-size:clamp(38px,5vw,64px); }
 
 #experience .experience-visual {
-  box-shadow:16px 16px 0 #602a32;
+  box-shadow:0 0 0 14px #602a32;
 }
 @media(max-width:700px) {
   #experience .experience-visual {
-    box-shadow:12px 12px 0 #602a32;
+    box-shadow:0 0 0 12px #602a32;
     margin-bottom:12px;
   }
 }
+
+#experience .experience-visual { outline:none; }
