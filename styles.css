@@ -255,3 +255,10 @@ a:focus-visible { outline:2px solid #b99b86; outline-offset:6px; }
  .site-footer { padding:24px; }
  .site-footer p { order:3; width:100%; }
 }
+
+/* Reserve square image space without relying on empty background elements. */
+#experience .experience-visual { position:relative; overflow:hidden; aspect-ratio:auto; background-image:none; }
+#experience .experience-visual::before { content:""; display:block; padding-top:100%; }
+#experience .experience-visual img { position:absolute; left:0; top:0; display:block; width:100%; height:300%; max-width:none; }
+#experience .experience-visual-2 img { top:-100%; }
+#experience .experience-visual-3 img { top:-200%; }
