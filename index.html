@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kathryn Sullivan | Beauty, Business &amp; Wellness</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&amp;family=DM+Sans:wght@400;500&amp;display=swap">
-<link rel="stylesheet" href="styles.css?v=contact-compact">
+<link rel="stylesheet" href="styles.css?v=contact-page">
 <script>
 (function () {
   const destinations = {
@@ -18,6 +18,7 @@
   if (destination) window.location.replace(destination);
 })();
 </script>
+<script>if(window.location.hash==="#contact")window.location.replace("contact.html");</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -26,35 +27,13 @@
 <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a>
 <a href="about.html">About</a>
 <a href="experience.html">Experience</a>
-<a href="projects.html">Projects</a><a href="#contact">Contact</a></nav>
+<a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
 </header>
 <main id="main"><section class="hero" id="home"><img class="photo" src="skincare-tray.jpg" alt="Editorial silver tray with skincare, cherries and an empty martini glass"><div class="copy"><h1>BEAUTY,<br>BUSINESS &amp;<br>WELLNESS</h1><p class="eyebrow">Strategy / Product / Education / Experience</p><p class="tag">Where science, creativity, and consumer experience meet.</p><a class="button" href="projects.html">Explore my work &nbsp; →</a></div></section></main>
-<footer class="contact" id="contact" aria-labelledby="contact-title">
-  <div class="contact-layout">
-    <div class="contact-panel">
-      <p class="eyebrow">A conversation starts here</p>
-      <h2 id="contact-title">Let’s<br>connect.</h2>
-      <p class="contact-message">For opportunities in beauty, brand experiences, and wellness, I’d love to hear from you.</p>
-      <div class="contact-links">
-        <a class="contact-method" href="mailto:20katiesullivan@gmail.com">
-          <span class="contact-label">Email</span>
-          <span class="contact-destination">20katiesullivan@gmail.com</span>
-        </a>
-        <a class="contact-method" href="https://www.linkedin.com/in/kathryn-sullivan-23a50b207">
-          <span class="contact-label">LinkedIn</span>
-          <span class="contact-destination">Connect with Kathryn</span>
-        </a>
-      </div>
-    </div>
-    <figure class="contact-image">
-      <img src="contact-editorial.jpg" alt="Ivory correspondence, a gold pen and burgundy lipstick on a silver tray with a dark red calla lily" width="1122" height="1402" loading="lazy">
-    </figure>
-  </div>
-  <div class="contact-bottom">
-    <a class="contact-name" href="index.html">Kathryn Sullivan</a>
-    <p>Beauty, Business &amp; Wellness</p>
-    <a class="back-top" href="#page-top">Back to top</a>
-  </div>
+<footer class="site-footer">
+<a class="footer-name" href="index.html">Kathryn Sullivan</a>
+<p>Beauty, Business &amp; Wellness</p>
+<a href="contact.html">Contact</a>
 </footer>
 </body>
 </html>

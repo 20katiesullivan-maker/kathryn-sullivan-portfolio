@@ -212,7 +212,7 @@ a:focus-visible { outline:2px solid #b99b86; outline-offset:6px; }
 .contact-layout { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); }
 .contact-panel { background:#f7efe3; color:#37171e; padding:36px 6vw; }
 .contact-panel .eyebrow { margin:0 0 20px; font-size:12px; letter-spacing:.17em; }
-.contact h2 { font-size:clamp(52px,6vw,84px); line-height:.98; letter-spacing:-.04em; margin:0 0 20px; }
+.contact :is(h1,h2) { font-size:clamp(52px,6vw,84px); line-height:.98; letter-spacing:-.04em; margin:0 0 20px; }
 .contact-message { font:17px/1.7 Georgia,serif; max-width:420px; margin:0 0 20px; }
 .contact .contact-method { display:block; margin:0; padding:10px 0; border:0; text-decoration:none; }
 .contact .contact-method:last-child { border:0; }
@@ -228,10 +228,30 @@ a:focus-visible { outline:2px solid #b99b86; outline-offset:6px; }
 @media(max-width:760px) {
  .contact-layout { grid-template-columns:1fr; }
  .contact-panel { padding:32px 24px; }
- .contact h2 { font-size:clamp(52px,12vw,72px); }
+ .contact :is(h1,h2) { font-size:clamp(52px,12vw,72px); }
  .contact-panel .eyebrow { margin-bottom:26px; }
  .contact-image { width:min(100%,340px); aspect-ratio:1; justify-self:center; margin:0 0 24px; }
  .contact-image img { object-position:center 56%; }
  .contact-bottom { padding:26px 24px; gap:16px 24px; }
  .contact-bottom p { width:100%; order:3; }
+}
+
+.contact-label { display:flex; align-items:center; gap:9px; color:#602a32; }
+.contact-icon { width:20px; height:20px; flex:none; }
+.contact-page { background:#f7efe3; padding:40px 6vw; }
+.contact-page .contact-layout { max-width:1120px; margin:0 auto; align-items:center; gap:5vw; }
+.contact-page .contact-panel { padding:24px 0; }
+.contact-page .contact-image { width:100%; aspect-ratio:4/5; max-width:400px; justify-self:end; }
+.contact-page .contact-image img { object-fit:cover; }
+.site-footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px; padding:24px 6vw; background:#37171e; color:#f7efe3; }
+.site-footer .footer-name { font:24px 'Bodoni Moda',Didot,Georgia,serif; }
+.site-footer p { margin:0; font-size:12px; letter-spacing:.09em; }
+.site-footer > a:last-child { font-size:14px; }
+@media(max-width:760px) {
+ .contact-page { padding:24px; }
+ .contact-page .contact-layout { gap:24px; }
+ .contact-page .contact-panel { padding:0; }
+ .contact-page .contact-image { width:min(100%,320px); justify-self:center; margin:0; }
+ .site-footer { padding:24px; }
+ .site-footer p { order:3; width:100%; }
 }
